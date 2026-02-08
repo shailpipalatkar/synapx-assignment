@@ -1,0 +1,8 @@
+Policy Number: ABC123
+Name of Insured: Sruthika Tamireddy
+Date of Loss: 12/02/2026
+Time: 14:30
+Location of Loss: Hyderabad
+Description of Accident: Minor collision at traffic signal.
+Claim Type: vehicle
+Estimate Amount: 12000
